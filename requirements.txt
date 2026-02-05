@@ -1,0 +1,16 @@
+# Polymarket
+py-clob-client>=0.6.0
+python-dotenv>=1.0.0
+
+# Odds API
+requests>=2.31.0
+
+# Matching
+thefuzz>=0.22.0
+python-Levenshtein>=0.25.0
+
+# Async
+aiohttp>=3.9.0
+
+# Logging
+structlog>=24.1.0
